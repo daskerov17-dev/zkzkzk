@@ -12,8 +12,8 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "PASTE_BOT_TOKEN_HERE")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "123456789"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8623241896:AAHziC-IEIv2dp038Pfqg52JyhjFwxPuLRc")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "1726516667"))
 TASK_ARTICLE_URL = "https://telegra.ph/II-chellendzh-dlya-ZK-Mart-2026-03-09"
 
 logging.basicConfig(level=logging.INFO)
